@@ -1,0 +1,12 @@
+{
+  "name": "AXOLOT RUN!!",
+  "short_name": "AXOLOT RUN!!",
+  "id": "com.example.gamename",
+  "description": "Ayuda a nuestro pequeño Axo a llegar a su hogar sano y seguro de los peligros que hay bajo el agua",
+  "orientation": "any",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
